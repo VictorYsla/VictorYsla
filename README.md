@@ -17,7 +17,7 @@
 <h2 align="">About Me</h2>
 
 **•** 📲 Mobile developer  
-**•** 💚 Node developer
+**•** 💚 Node.js developer
 
 <h2>Languages and Tools</h2>
 
